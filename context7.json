@@ -1,0 +1,26 @@
+{
+  "projectTitle": "pyKMC",
+  "description": "Python kinetic Monte Carlo (KMC) framework for atomistic reaction networks, atomic environments, and long-timescale surface/bulk dynamics.",
+  "folders": [
+    "docs",
+    "src",
+    "pykmc",
+    "examples"
+  ],
+  "excludeFolders": [
+    ".git",
+    ".pixi",
+    "build",
+    "dist",
+    "tests",
+    "__pycache__"
+  ],
+  "excludeFiles": [
+    "pixi.lock",
+    "uv.lock"
+  ],
+  "rules": [
+    "Use documented public pyKMC APIs for lattice/off-lattice KMC simulations and atomic environment matching.",
+    "Preserve energy and rate unit conventions documented in the package reference."
+  ]
+}
